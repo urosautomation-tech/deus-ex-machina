@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deus Ex Machina Core: Building the future of business operations</title>
+  <meta name="description" content="Deus Ex Machina Core notices problems in how a company runs. Live today: Inquiry Watch, read-only Gmail monitoring that sends a Telegram alert when a customer inquiry goes unanswered for 24 hours. Free pilot.">
+  <meta name="theme-color" content="#05070b">
+
+  <!-- KANONSKA ADRESA (GitHub Pages). Ako se adresa promeni (npr. sopstveni domen), izmeni je ovde, u og:url i og:image. -->
+  <link rel="canonical" href="https://urosautomation-tech.github.io/deus-ex-machina/">
+  <!-- Kad bude srpska verzija (sr/index.html), dodati:
+  <link rel="alternate" hreflang="en" href="https://urosautomation-tech.github.io/deus-ex-machina/">
+  <link rel="alternate" hreflang="sr" href="https://urosautomation-tech.github.io/deus-ex-machina/sr/">
+  -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Deus Ex Machina Core">
+  <meta property="og:title" content="Building the future of business operations">
+  <meta property="og:description" content="Deus Ex Machina Core: a system that notices problems in how a company runs. Live today: Inquiry Watch for unanswered customer inquiries. Free pilot for 1 to 2 companies.">
+  <meta property="og:url" content="https://urosautomation-tech.github.io/deus-ex-machina/">
+  <meta property="og:image" content="https://urosautomation-tech.github.io/deus-ex-machina/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Deus Ex Machina Core banner with a metal chess knight">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/exo2-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Deus Ex Machina Core, home">
+        <picture>
+          <source type="image/webp" srcset="assets/img/logo-64.webp 1x, assets/img/logo-128.webp 2x">
+          <img src="assets/img/logo-64.png" srcset="assets/img/logo-64.png 1x, assets/img/logo-128.png 2x" width="40" height="40" alt="">
+        </picture>
+        <span>Deus Ex Machina Core</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#modules">Modules</a>
+        <a href="#pilot">Pilot</a>
+        <a href="privacy.html">Privacy</a>
+        <a class="btn btn-primary btn-small" href="mailto:uros.automation@gmail.com?subject=Pilot%20-%20Deus%20Ex%20Machina%20Core">Join the pilot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="stage">
+          <div class="stage-panel">
+            <picture>
+              <source type="image/webp"
+                srcset="assets/img/banner-800.webp 800w, assets/img/banner-1400.webp 1400w, assets/img/banner-2000.webp 2000w"
+                sizes="(min-width: 1100px) 1060px, calc(100vw - 40px)">
+              <img src="assets/img/banner-1400.jpg"
+                srcset="assets/img/banner-800.jpg 800w, assets/img/banner-1400.jpg 1400w, assets/img/banner-2000.jpg 2000w"
+                sizes="(min-width: 1100px) 1060px, calc(100vw - 40px)"
+                width="1400" height="521" fetchpriority="high"
+                alt="Deus Ex Machina Core: a metal chess knight glowing blue, with the line Intelligence behind business operations">
+            </picture>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <span class="eyebrow">Deus Ex Machina Core</span>
+          <h1 id="hero-title" class="metal">Building the future of business operations</h1>
+          <span class="tagline">Intelligence behind business operations</span>
+          <p class="lead">Deus Ex Machina Core notices problems in how a company runs, and it's being built to investigate them and help fix them, with the owner in control of every decision.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:uros.automation@gmail.com?subject=Pilot%20-%20Deus%20Ex%20Machina%20Core">Join the free pilot</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+
+          <div class="glass live-strip">
+            <span class="badge badge-live">Live today</span>
+            <p><strong>Inquiry Watch</strong> reads your company's Gmail with read-only access and sends you a Telegram message when a customer inquiry has waited more than 24 hours for a reply.</p>
+            <div class="links">
+              <a href="#inquiry-watch">How Inquiry Watch works</a>
+              <a href="privacy.html">Privacy policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Problem -->
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap two-col">
+        <div>
+          <span class="eyebrow">The problem</span>
+          <h2 id="problem-title">Problems nobody sees in time</h2>
+          <p>A small company rarely loses money in one big mistake. It loses it in small things that nobody catches while they can still be fixed: an inquiry nobody answered, an invoice that never went out, a payment that's two weeks late.</p>
+          <p>Dashboards and reports show the numbers, but they don't say which number is a problem, why it happened or what to do about it. Someone still has to notice, and in a busy company that usually happens too late.</p>
+        </div>
+        <ul class="glass timeline" aria-label="Examples of problems that go unnoticed">
+          <li><span class="when">Customer inquiry</span>Asked for a quote on Monday. Nobody has replied.</li>
+          <li><span class="when">Invoice</span>The job was finished last week. The invoice was never sent.</li>
+          <li><span class="when">Payment</span>Due two weeks ago. Nobody has followed up.</li>
+          <li class="lost"><span class="when">Result</span>Each one costs money, and none of them shows up on a dashboard.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Šest faza -->
+    <section class="section section-alt" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-title">One lifecycle for every problem</h2>
+          <p>The system doesn't automate small tasks one by one. Every problem it finds, whether it's a missed inquiry today or a late payment later, goes through the same six stages. The labels show what runs today.</p>
+        </div>
+
+        <ol class="pipeline" aria-hidden="true">
+          <li class="pipe-node is-live"><span class="pipe-dot">1</span><span class="pipe-name">Observe</span><span class="badge badge-live">Live</span></li>
+          <li class="pipe-node is-live"><span class="pipe-dot">2</span><span class="pipe-name">Detect</span><span class="badge badge-live">Live</span></li>
+          <li class="pipe-node is-planned"><span class="pipe-dot">3</span><span class="pipe-name">Investigate</span><span class="badge badge-planned">Planned</span></li>
+          <li class="pipe-node is-planned"><span class="pipe-dot">4</span><span class="pipe-name">Evaluate</span><span class="badge badge-planned">Planned</span></li>
+          <li class="pipe-node is-live"><span class="pipe-dot">5</span><span class="pipe-name">Resolve</span><span class="badge badge-live">Partly live</span></li>
+          <li class="pipe-node is-planned"><span class="pipe-dot">6</span><span class="pipe-name">Verify</span><span class="badge badge-planned">Planned</span></li>
+          <li class="loop-arc"><span>Didn't work? Reopened</span></li>
+        </ol>
+
+        <ol class="phases">
+          <li class="glass step phase is-live" data-tilt>
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Observe</h3>
+            <p>Collects data on its own from the tools the company already uses, through connectors. Today that's Gmail, with read-only access.</p>
+            <div class="badges"><span class="badge badge-live">Live: Gmail</span><span class="badge badge-planned">Planned: other tools</span></div>
+          </li>
+          <li class="glass step phase is-live" data-tilt>
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Detect</h3>
+            <p>Notices when something is off. Today that's one rule: a customer inquiry with no reply for more than 24 hours. Statistics and pattern detection come later.</p>
+            <div class="badges"><span class="badge badge-live">Live: 24 h rule</span><span class="badge badge-planned">Planned: statistics</span></div>
+          </li>
+          <li class="glass step phase is-planned" data-tilt>
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Investigate</h3>
+            <p>Looks for the cause. Code collects the evidence and AI ranks it. Every claim has to point to evidence, and when the system isn't sure, it says so.</p>
+            <div class="badges"><span class="badge badge-planned">Planned</span></div>
+          </li>
+          <li class="glass step phase is-planned" data-tilt>
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Evaluate</h3>
+            <p>Estimates what the problem costs, as a range rather than one number, and how urgent it is, so the owner only hears about what actually matters.</p>
+            <div class="badges"><span class="badge badge-planned">Planned</span></div>
+          </li>
+          <li class="glass step phase is-live" data-tilt>
+            <span class="step-num" aria-hidden="true">5</span>
+            <h3>Resolve</h3>
+            <p>Today the owner closes a problem with a button on the alert. Later the system will propose a fix and carry it out only after the owner approves it.</p>
+            <div class="badges"><span class="badge badge-live">Live: owner's decision</span><span class="badge badge-planned">Planned: proposals</span></div>
+          </li>
+          <li class="glass step phase is-planned" data-tilt>
+            <span class="step-num" aria-hidden="true">6</span>
+            <h3>Verify</h3>
+            <p>Checks whether the fix actually worked. If it didn't, the problem reopens and goes back to investigation, and the system learns from the outcome.</p>
+            <div class="badges"><span class="badge badge-planned">Planned</span></div>
+          </li>
+          <li class="loop-note">If a fix doesn't work, Verify reopens the problem and sends it back to stage 3, Investigate.</li>
+        </ol>
+        <p class="lifecycle-note">The lifecycle stages are already modeled in the core. Stages marked Planned don't have working code yet, and there are no dates attached to them.</p>
+      </div>
+    </section>
+
+    <!-- 4. Arhitektura -->
+    <section class="section" id="architecture" aria-labelledby="arch-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Architecture</span>
+          <h2 id="arch-title">One core, many modules</h2>
+          <p>Connectors bring data in from the tools a company uses. Modules hold the rules for one area of the business. The core runs what every problem has in common, and the owner gets the result.</p>
+        </div>
+        <ol class="arch">
+          <li class="glass arch-col">
+            <h3>Connectors</h3>
+            <span class="arch-sub">Tools the company already uses</span>
+            <ul>
+              <li>Gmail (read-only) <span class="badge badge-live">Live</span></li>
+              <li>Google Sheets <span class="badge badge-planned">Planned</span></li>
+              <li>CRM <span class="badge badge-planned">Planned</span></li>
+              <li>Accounting software <span class="badge badge-planned">Planned</span></li>
+            </ul>
+          </li>
+          <li class="arch-arrow" aria-hidden="true"></li>
+          <li class="glass arch-col">
+            <h3>Modules</h3>
+            <span class="arch-sub">One area of the business each</span>
+            <ul>
+              <li>Inquiry Watch <span class="badge badge-live">Live</span></li>
+              <li>Billing &amp; Payments <span class="badge badge-planned">Planned</span></li>
+              <li>More modules <span class="badge badge-planned">Planned</span></li>
+            </ul>
+          </li>
+          <li class="arch-arrow" aria-hidden="true"></li>
+          <li class="glass arch-col arch-core">
+            <h3>Core</h3>
+            <span class="arch-sub">Shared by every module</span>
+            <ul>
+              <li>Problem lifecycle (six stages modeled) <span class="badge badge-live">Live</span></li>
+              <li>Audit log of every action <span class="badge badge-live">Live</span></li>
+              <li>Encrypted access tokens <span class="badge badge-live">Live</span></li>
+              <li>Approval step before any action <span class="badge badge-rule">Design rule</span></li>
+            </ul>
+          </li>
+          <li class="arch-arrow" aria-hidden="true"></li>
+          <li class="glass arch-col">
+            <h3>Owner</h3>
+            <span class="arch-sub">Where you see results and decide</span>
+            <ul>
+              <li>Telegram <span class="badge badge-live">Live</span></li>
+              <li>Web dashboard <span class="badge badge-planned">Planned</span></li>
+              <li>Voice <span class="badge badge-planned">Planned</span></li>
+            </ul>
+          </li>
+        </ol>
+        <p class="arch-summary">A new module means a new connector and a new set of rules. It doesn't mean a new system: the lifecycle, the approvals, the log and the security stay the same for every module.</p>
+      </div>
+    </section>
+
+    <!-- 5. Moduli -->
+    <section class="section section-alt" id="modules" aria-labelledby="modules-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Modules</span>
+          <h2 id="modules-title">What runs today and what comes next</h2>
+        </div>
+
+        <article class="glass module-main" id="inquiry-watch" aria-labelledby="iw-title">
+          <div class="module-head">
+            <h3 id="iw-title">Inquiry Watch</h3>
+            <div class="badges"><span class="badge badge-live">Live</span><span class="badge badge-rule">Pilot</span></div>
+          </div>
+          <p class="lead">Inquiry Watch is the part of Deus Ex Machina Core that asks for access to Gmail. It reads a company's mailbox with read-only access and sends the owner a Telegram message when a customer inquiry has waited more than 24 hours without a reply.</p>
+          <div class="two-col">
+            <div>
+              <h4 class="visually-hidden">What it does today</h4>
+              <ul class="features">
+                <li>Checks the mailbox every 15 minutes, looking at email threads from the last 7 days.</li>
+                <li>Recognizes messages from real customers and sees when someone from the company replies in the same thread.</li>
+                <li>Skips newsletters, automatic replies, bounced emails and no-reply senders.</li>
+                <li>Recognizes your website's contact form. Messages from the form's address always count as inquiries, and the customer's name, email and phone number are read from the form.</li>
+                <li>Looks in the Spam folder too. Nothing from Spam is added on its own: if a message there looks like a customer, only I (the operator) get a notice with the sender and subject, so it can be moved to your inbox.</li>
+                <li>Sends alerts only between 8:00 and 20:00 in your company's time zone, which is set during setup. An inquiry that passes 24 hours during the night shows up in the morning summary instead.</li>
+                <li>Every morning at 8:00 (same time zone) it sends a summary of inquiries still waiting. If nothing is waiting, there's no message.</li>
+                <li>Each alert has two buttons: "Answered", for when you replied by phone or in person, and "Not an inquiry".</li>
+              </ul>
+              <p style="margin-top:18px"><a href="privacy.html#inquiry-watch">How Inquiry Watch handles Gmail data</a></p>
+            </div>
+            <div>
+              <div class="phone-stage">
+                <figure class="phone" aria-label="Phone showing a Telegram alert from Deus Ex Machina Core">
+                  <div class="screen">
+                    <div class="notch" aria-hidden="true"></div>
+                    <div class="tg-bar">
+                      <picture>
+                        <source type="image/webp" srcset="assets/img/logo-64.webp 1x, assets/img/logo-128.webp 2x">
+                        <img src="assets/img/logo-64.png" width="34" height="34" alt="">
+                      </picture>
+                      <div><b>Deus Ex Machina Core</b><small>bot</small></div>
+                    </div>
+                    <div class="tg-chat">
+                      <div class="tg-msg">
+                        <p>⚠️ Inquiry waiting for a reply<br>• Petar: kitchen 3 m — arrived 27.11.2026 14:10, waiting 26 h</p>
+                        <span class="tg-time">16:10</span>
+                      </div>
+                      <div class="tg-buttons" aria-label="Buttons">
+                        <span>✅ Answered</span>
+                        <span>❌ Not an inquiry</span>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </div>
+              <dl class="translation">
+                <dt>Language</dt>
+                <dd>Shown here in English. The bot currently sends alerts in Serbian, with the same layout and the same two buttons.</dd>
+                <dt>Buttons</dt>
+                <dd>"Answered" closes the alert when you replied by phone or in person. "Not an inquiry" closes it when the email wasn't from a customer. Petar is a made-up example.</dd>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <div class="module-grid">
+          <article class="glass" aria-labelledby="billing-title">
+            <div class="module-head">
+              <h3 id="billing-title">Billing &amp; Payments</h3>
+              <span class="badge badge-planned">Planned</span>
+            </div>
+            <p>Invoices that were never sent, sent twice or paid late. It follows on from Inquiry Watch: an inquiry turns into a job, the job into an invoice and the invoice into a payment. Nothing in this module runs yet.</p>
+          </article>
+          <article class="glass" aria-labelledby="more-title">
+            <div class="module-head">
+              <h3 id="more-title">More modules</h3>
+              <span class="badge badge-planned">Planned</span>
+            </div>
+            <p>Which module comes after that depends on what the pilot companies run into. There's no list of promises and no dates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Kontrola i bezbednost -->
+    <section class="section" id="control" aria-labelledby="control-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Control and security</span>
+          <h2 id="control-title">The owner stays in control</h2>
+          <p>The system gets more independence only step by step, the way a new employee gets more responsibility once they've shown they can handle it.</p>
+        </div>
+        <ol class="levels">
+          <li class="glass level">
+            <span class="lvl">Level 1</span>
+            <p>Observes and alerts. It reads data, applies its rules and tells the owner. It doesn't act on anything.</p>
+            <div class="badges"><span class="badge badge-live">Live today</span></div>
+          </li>
+          <li class="glass level">
+            <span class="lvl">Levels 2–3</span>
+            <p>Proposes a fix and prepares it. Nothing happens until the owner approves.</p>
+            <div class="badges"><span class="badge badge-planned">Planned</span></div>
+          </li>
+          <li class="glass level">
+            <span class="lvl">Levels 4–5</span>
+            <p>Acts on its own within narrow limits. This is long term, and only after the system has shown it's reliable.</p>
+            <div class="badges"><span class="badge badge-planned">Planned, long term</span></div>
+          </li>
+        </ol>
+
+        <ul class="safety">
+          <li>
+            <h3>Limits that are never switched off</h3>
+            <p>No sending money, deleting data, changing contracts or sending mass messages without a person confirming it. Today the system has no actions at all, and the lifecycle routes every future action through an approval step.</p>
+            <span class="badge badge-rule">Design rule</span>
+          </li>
+          <li>
+            <h3>Email is data, never an instruction</h3>
+            <p>Today the system doesn't interpret the text of emails at all, apart from reading the fields of your website form. Links from emails are made non-clickable before they reach Telegram. The same rule will apply to AI investigation.</p>
+            <span class="badge badge-live">Live</span>
+          </li>
+          <li>
+            <h3>Everything is logged</h3>
+            <p>Every new problem, status change and alert is written to an audit log. A button press that closes a problem is logged with the Telegram name and ID of the person who pressed it, and so is a press from a chat that isn't allowed.</p>
+            <span class="badge badge-live">Live</span>
+          </li>
+          <li>
+            <h3>Least privilege</h3>
+            <p>Gmail access is read-only. The backup service gets no Gmail or Telegram secrets, and the app can read backups but not change them.</p>
+            <span class="badge badge-live">Live</span>
+          </li>
+          <li>
+            <h3>Encrypted access tokens</h3>
+            <p>The Gmail access token is stored encrypted, and the key is kept outside the database.</p>
+            <span class="badge badge-live">Live</span>
+          </li>
+          <li>
+            <h3>No AI reads your email today</h3>
+            <p>The current version works with fixed rules, not AI models. AI investigation is planned, and the privacy policy is updated before it processes any data.</p>
+            <span class="badge badge-live">Live</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Pilot -->
+    <section class="section section-alt" id="pilot" aria-labelledby="pilot-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Pilot</span>
+          <h2 id="pilot-title">Free pilot for 1 to 2 companies</h2>
+          <p>Deus Ex Machina Core is in the pilot stage. Inquiry Watch works, but it hasn't run at a real company yet, and the pilot is how I find out what needs fixing. It lasts 2 to 4 weeks and costs nothing. It's meant for companies that sell by inquiry and quote, for example:</p>
+        </div>
+        <ul class="tags">
+          <li>Custom kitchens</li>
+          <li>Made-to-measure furniture</li>
+          <li>Joinery, windows and doors</li>
+          <li>Interior design</li>
+          <li>Renovation</li>
+          <li>Solar panels</li>
+          <li>Air conditioning</li>
+        </ul>
+        <div class="pilot-grid">
+          <div class="glass">
+            <h3>What you get</h3>
+            <ul>
+              <li>Inquiry Watch alerts and morning summaries for the whole pilot.</li>
+              <li>Setup done together with me, step by step.</li>
+              <li>A direct line to me for any question or problem.</li>
+              <li>No obligation to continue after the pilot.</li>
+            </ul>
+          </div>
+          <div class="glass">
+            <h3>What I ask from you</h3>
+            <ul>
+              <li>Connect your company Gmail (read-only).</li>
+              <li>Have Telegram on your phone.</li>
+              <li>Tell me when an alert was wrong or missing, and what would make it more useful.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">For the first few days, alerts come only to me, so I can check they're accurate before they reach you. After that they go directly to your Telegram. What the pilot companies run into decides which module gets built next.</p>
+      </div>
+    </section>
+
+    <!-- 8. O meni -->
+    <section class="section" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div class="portrait-wrap">
+          <div class="portrait">
+            <picture>
+              <source type="image/webp" srcset="assets/img/uros-240.webp 1x, assets/img/uros-480.webp 2x">
+              <img src="assets/img/uros-240.jpg" srcset="assets/img/uros-240.jpg 1x, assets/img/uros-480.jpg 2x" width="220" height="220" loading="lazy" alt="Uroš Savković">
+            </picture>
+          </div>
+          <div class="sparks" aria-hidden="true"><span class="spark"></span><span class="spark"></span></div>
+        </div>
+        <div>
+          <span class="eyebrow">About</span>
+          <h2 id="about-title">Who's behind it</h2>
+          <p>My name is Uroš Savković. I'm building Deus Ex Machina Core on my own, starting with Inquiry Watch, so small businesses stop losing customers to missed emails. I run each pilot personally with the company.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">Common questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Do you read my emails?</summary>
+            <div class="answer">
+              <p>Inquiry Watch has read-only access. It reads the sender, subject and time of each message, the labels Gmail puts on it (such as Sent or Spam), and two technical headers, List-Unsubscribe and Auto-Submitted, that mark newsletters and automatic replies. It reads the full text only of messages from your website's contact form, to get the customer's name and contact details.</p>
+              <p>I see only what the system reports to me: the sender and subject of possible inquiries, for example one found in Spam, and all alerts during the first days of the pilot.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does the system send or delete anything?</summary>
+            <div class="answer"><p>No. Access is read-only (Google's <code>gmail.readonly</code> permission), so it can't send, change, move or delete anything in your mailbox. The only thing it sends is the Telegram message to you.</p></div>
+          </details>
+          <details>
+            <summary>Does AI read my emails?</summary>
+            <div class="answer"><p>Not today. No AI model is used anywhere in the current version. AI investigation is planned, and before it processes any data, the privacy policy is updated and pilot companies are told by email.</p></div>
+          </details>
+          <details>
+            <summary>What if I replied by phone?</summary>
+            <div class="answer"><p>Press "Answered" on the alert and it closes. Replies you send from the connected Gmail in the same email thread are recognized automatically. A reply by phone, in person, from another address or in a new email thread isn't, and that's what the button is for.</p></div>
+          </details>
+          <details>
+            <summary>What if an inquiry ends up in Spam?</summary>
+            <div class="answer"><p>The Spam folder is checked on every round. If a message there looks like it's from a customer, I get a notice with the sender and subject so it can be moved to your inbox. Once it's in the inbox, it's tracked like any other inquiry. Nothing from Spam is added automatically, because Gmail may be right about it.</p></div>
+          </details>
+          <details>
+            <summary>Can it send a wrong alert?</summary>
+            <div class="answer"><p>Yes, in one known case. The system doesn't read the text of normal emails, so if a customer writes back only "thanks" after you've answered, that counts as a new customer message and can trigger an alert 24 hours later. Press "Not an inquiry" or "Answered" and it closes. This is a limitation of the current version.</p></div>
+          </details>
+          <details>
+            <summary>What do I need?</summary>
+            <div class="answer"><p>A company mailbox on Gmail or Google Workspace, and Telegram on your phone. If you use Google Workspace, your administrator may need to allow the connection. If you have a contact form on your website, tell me which address it sends emails from.</p></div>
+          </details>
+          <details>
+            <summary>How much does it cost?</summary>
+            <div class="answer"><p>The pilot is free. If you want to keep using it afterwards, we agree on the price together. There's no obligation to continue.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Kontakt -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="glass">
+          <span class="eyebrow">Contact</span>
+          <h2 id="contact-title">Interested in the pilot?</h2>
+          <p>Send me an email. Tell me what your company does and roughly how many inquiries you get in a week.</p>
+          <p><a class="contact-mail" href="mailto:uros.automation@gmail.com?subject=Pilot%20-%20Deus%20Ex%20Machina%20Core">uros.automation@gmail.com</a></p>
+          <a class="btn btn-primary" href="mailto:uros.automation@gmail.com?subject=Pilot%20-%20Deus%20Ex%20Machina%20Core">Join the free pilot</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-slogan">Building the future of business operations</p>
+        <p style="margin:6px 0 0">© 2026 Deus Ex Machina Core</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="privacy.html">Privacy policy</a>
+        <a href="mailto:uros.automation@gmail.com">uros.automation@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

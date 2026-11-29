@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Deus Ex Machina Core</title>
+  <meta name="description" content="Privacy policy for the Deus Ex Machina Core platform and its live module Inquiry Watch: read-only Gmail access, what is stored, what is sent to Telegram, retention and deletion.">
+  <meta name="theme-color" content="#05070b">
+  <!-- KANONSKA ADRESA (GitHub Pages) -->
+  <link rel="canonical" href="https://urosautomation-tech.github.io/deus-ex-machina/privacy.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Deus Ex Machina Core: Privacy Policy">
+  <meta property="og:description" content="Read-only Gmail access, what is stored, what is sent to Telegram, retention and deletion.">
+  <meta property="og:url" content="https://urosautomation-tech.github.io/deus-ex-machina/privacy.html">
+  <meta property="og:image" content="https://urosautomation-tech.github.io/deus-ex-machina/assets/img/og-image.jpg">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/exo2-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Deus Ex Machina Core, home">
+        <picture>
+          <source type="image/webp" srcset="assets/img/logo-64.webp 1x, assets/img/logo-128.webp 2x">
+          <img src="assets/img/logo-64.png" width="40" height="40" alt="">
+        </picture>
+        <span>Deus Ex Machina Core</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="./#how">How it works</a>
+        <a href="./#modules">Modules</a>
+        <a href="./#faq">FAQ</a>
+        <a class="btn btn-ghost btn-small" href="./">Back to home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="wrap">
+      <span class="eyebrow">Deus Ex Machina Core</span>
+      <h1 class="metal">Privacy Policy</h1>
+      <p class="updated">Last updated: 29 November 2026</p>
+      <p>Deus Ex Machina Core is a platform for spotting problems in how a company runs. It has one live module today, Inquiry Watch, which reads a company's Gmail and sends a Telegram message when a customer inquiry has waited too long for a reply. This page explains what data the platform accesses, what it keeps, where, for how long, and how you can remove it. It describes the current version of the software.</p>
+
+      <nav class="glass toc" aria-label="Contents">
+        <ol>
+          <li><a href="#who">Who is responsible</a></li>
+          <li><a href="#scope">What this policy covers</a></li>
+          <li><a href="#principles">Rules for every module</a></li>
+          <li><a href="#google">Inquiry Watch: data read from Gmail</a></li>
+          <li><a href="#stored">What is stored and where</a></li>
+          <li><a href="#telegram">What is sent to Telegram</a></li>
+          <li><a href="#not">What we don't do</a></li>
+          <li><a href="#limited-use">Google API Limited Use</a></li>
+          <li><a href="#retention">How long data is kept</a></li>
+          <li><a href="#delete">Revoking access and deletion</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="who">1. Who is responsible</h2>
+      <p>Deus Ex Machina Core is developed and operated by Uroš Savković. For any question about your data, or to ask for it to be deleted, write to <a href="mailto:uros.automation@gmail.com">uros.automation@gmail.com</a>.</p>
+      <p>In this policy, "operator" means me, Uroš Savković. "You" means the company that uses the platform, and "customers" means the people who contact that company.</p>
+
+      <h2 id="scope">2. What this policy covers</h2>
+      <p>This policy covers the whole Deus Ex Machina Core platform. Today the only part that processes personal data is the Inquiry Watch module, described in detail in sections 4 to 11. The Google app that requests Gmail access is called "Deus Ex Machina".</p>
+      <p>Other parts shown on the website, such as AI investigation, cost estimates, the Billing &amp; Payments module and connectors for other tools, are planned. They don't run and don't process any data.</p>
+
+      <h2 id="principles">3. Rules for every module</h2>
+      <ul>
+        <li>Each module gets only the access it needs, read-only wherever possible.</li>
+        <li>Data is used only to provide the service to your company.</li>
+        <li>Data is never sold, never used for advertising and never used to train AI models.</li>
+        <li>Every action the system takes is written to an audit log.</li>
+        <li>Access tokens for connected tools are stored encrypted.</li>
+        <li>This policy is updated before any new module or AI investigation starts processing new types of data, and companies using the platform are told by email before the change applies to them.</li>
+      </ul>
+
+      <p class="eyebrow" id="inquiry-watch" style="margin-top:2.6em">Module: Inquiry Watch (live). Sections 4 to 11</p>
+
+      <h2 id="google">4. Inquiry Watch: data read from Gmail</h2>
+      <p>The service asks Google for one permission: <code>https://www.googleapis.com/auth/gmail.readonly</code>. It allows reading the mailbox, and nothing else. The service cannot send, change, move, label or delete email.</p>
+      <h3>What is read</h3>
+      <ul>
+        <li>The email address of the connected account, to confirm which mailbox is connected.</li>
+        <li>Email threads from the last 7 days, checked every 15 minutes. For each message the service reads only these headers and metadata: sender name and address, subject, the time Gmail received it, Gmail's labels (for example Inbox, Sent, Draft, Spam), Gmail's message and thread IDs, whether the <code>List-Unsubscribe</code> header is present, and the value of the <code>Auto-Submitted</code> header. Those two headers are used to recognize newsletters and automatic replies.</li>
+        <li>The full text of a message is read only when it comes from an address you have listed as your website contact form. From that text the service takes the customer's name, email address, phone number and message.</li>
+        <li>The Spam folder is checked with the same header-only reading, to find customer inquiries that Gmail marked as spam.</li>
+      </ul>
+      <h3>What is not read</h3>
+      <ul>
+        <li>The body of normal emails (anything not sent from your website form).</li>
+        <li>Attachments.</li>
+        <li>Contacts, calendar, Drive or any other Google data.</li>
+      </ul>
+
+      <h2 id="stored">5. What is stored and where</h2>
+      <ul>
+        <li>The Gmail connection: the account's email address and the OAuth access token. The token is encrypted (Fernet: AES-128 with an integrity check) with a key that is kept outside the database.</li>
+        <li>For each customer inquiry: the Gmail thread ID, the customer's name and email address and the email subject. For website form messages also the phone number and up to the first 60 characters of the message, which become part of the inquiry title. The full form text is not stored.</li>
+        <li>For each message in an inquiry thread: the Gmail message ID, whether it was a customer message or your reply, and the time.</li>
+        <li>For threads that are not inquiries: only the thread ID and Gmail's change marker (history ID), so unchanged threads are not read again.</li>
+        <li>Open and closed inquiries waiting for a reply, with their status, and who pressed a Telegram button and when (Telegram name and user ID).</li>
+        <li>A log of system actions, such as "alert sent" or "Gmail connection failed". For possible inquiries found in Spam, and for messages that look like a website form but weren't recognized, this log includes the sender and subject.</li>
+        <li>Company settings: company name, time zone, website form addresses and the Telegram chat ID that receives alerts.</li>
+      </ul>
+      <p>The pilot has not started yet. When it starts, this data will be stored in a PostgreSQL database on a server that will be hosted in the EU (Oracle Cloud, Frankfurt, Germany). The database will not be reachable from the internet. Oracle acts only as the hosting provider.</p>
+
+      <h2 id="telegram">6. What is sent to Telegram</h2>
+      <p>Telegram is the only channel the service uses to send messages.</p>
+      <ul>
+        <li>Alert: when an inquiry has waited more than 24 hours without a reply. It contains the customer's name, the email subject (or the start of the form message), when it arrived and how long it has been waiting, plus two buttons: "Answered" and "Not an inquiry". Alerts are sent only between 8:00 and 20:00 in your company's time zone, which is set during setup.</li>
+        <li>Morning summary at 8:00 in the same time zone: the same details for every inquiry still waiting. It is not sent if nothing is waiting.</li>
+        <li>A notice when the Gmail connection has expired or been revoked.</li>
+      </ul>
+      <h3>Who receives the messages</h3>
+      <ul>
+        <li>Normally, the Telegram chat you choose during setup.</li>
+        <li>At the start of each pilot the service runs in "silent mode": all of the messages above go to the operator instead of you, marked with your company name, so their accuracy can be checked first. Silent mode is also the default whenever no mode is set.</li>
+        <li>Always to the operator only: possible inquiries found in Spam and messages that look like a website form but weren't recognized (sender and subject), and technical setup errors.</li>
+      </ul>
+      <p>Telegram is a third-party service, so these messages pass through Telegram's servers and are also covered by Telegram's own privacy policy. Web links that appear in a sender name or subject are made non-clickable before sending.</p>
+
+      <h2 id="not">7. What we don't do</h2>
+      <ul>
+        <li>We don't send email from your account, and we don't change, move, label or delete any email.</li>
+        <li>We don't sell your data or your customers' data.</li>
+        <li>We don't use the data for advertising.</li>
+        <li>We don't use the data to train AI or machine learning models.</li>
+        <li>No AI reads your email. The current version uses fixed rules, not AI models.</li>
+        <li>We don't share the data with anyone, except Telegram for delivering messages and the hosting provider that runs the server.</li>
+        <li>Only the operator has access to the data, and only to run the service, to fix problems, for security, when you ask, or when the law requires it.</li>
+      </ul>
+
+      <h2 id="limited-use">8. Google API Limited Use</h2>
+      <blockquote>
+        <p>Deus Ex Machina's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      </blockquote>
+
+      <h2 id="retention">9. How long data is kept</h2>
+      <ul>
+        <li>Data is kept while your company uses the service.</li>
+        <li>It is deleted within 30 days after the pilot or service ends, or within 30 days after you ask for deletion, whichever comes first.</li>
+        <li>The database is backed up every night and the 14 most recent copies are kept. Older copies are deleted automatically, so deleted data disappears from backups at the latest 14 nights after it is deleted from the database.</li>
+        <li>Technical server logs are rotated automatically by size.</li>
+      </ul>
+
+      <h2 id="delete">10. Revoking access and deletion</h2>
+      <ul>
+        <li>You can remove the service's access to Gmail at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. From that moment the service can no longer read your mailbox.</li>
+        <li>To have your data deleted, or to ask what is stored about your company, write to <a href="mailto:uros.automation@gmail.com">uros.automation@gmail.com</a>. Deletion is done within 30 days, and backups expire as described above.</li>
+      </ul>
+
+      <h2 id="security">11. Security</h2>
+      <ul>
+        <li>The Gmail token is encrypted in the database. The encryption key is kept in a separate configuration file, not in the code or the database.</li>
+        <li>The database is not exposed to the internet. The server only makes outgoing connections to Gmail and Telegram, over HTTPS.</li>
+        <li>Backups are readable only by the service's own system user.</li>
+      </ul>
+
+      <h2 id="changes">12. Changes to this policy</h2>
+      <p>If this policy changes, the date at the top changes too, and companies using the platform are told by email before the change applies to them. The policy is always updated before a new module or AI investigation starts processing new types of data.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-slogan">Building the future of business operations</p>
+        <p style="margin:6px 0 0">© 2026 Deus Ex Machina Core</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="./">Home</a>
+        <a href="mailto:uros.automation@gmail.com">uros.automation@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
