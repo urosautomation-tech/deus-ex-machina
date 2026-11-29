@@ -250,7 +250,7 @@
               <h4 class="visually-hidden">What it does today</h4>
               <ul class="features">
                 <li>Checks the mailbox every 15 minutes, looking at email threads from the last 7 days.</li>
-                <li>Recognizes messages from real customers and sees when someone from the company replies in the same thread.</li>
+                <li>Recognizes messages from real customers and sees when someone from the company replies to the customer in the same thread.</li>
                 <li>Skips newsletters, automatic replies, bounced emails and no-reply senders.</li>
                 <li>Recognizes your website's contact form. Messages from the form's address always count as inquiries, and the customer's name, email and phone number are read from the form.</li>
                 <li>Looks in the Spam folder too. Nothing from Spam is added on its own: if a message there looks like a customer, only I (the operator) get a notice with the sender and subject, so it can be moved to your inbox.</li>
@@ -351,7 +351,7 @@
           </li>
           <li>
             <h3>Problems and alerts are logged</h3>
-            <p>Every new problem, status change and alert is written to an audit log. A button press that closes a problem is logged with the Telegram name and ID of the person who pressed it, and so is a press from a chat that isn't allowed.</p>
+            <p>Every new problem, status change and alert is written to an audit log. A button press that closes a problem is logged with the Telegram name and ID of the person who pressed it, and so is a press from a chat that isn't allowed. A problem closed automatically is logged with the ID and time of the email that was recognized as the reply.</p>
             <span class="badge badge-live">Live</span>
           </li>
           <li>
@@ -447,7 +447,7 @@
           <details>
             <summary>Do you read my emails?</summary>
             <div class="answer">
-              <p>Inquiry Watch has read-only access. It reads the sender, subject and time of each message, the labels Gmail puts on it (such as Sent or Spam), and two technical headers, List-Unsubscribe and Auto-Submitted, that mark newsletters and automatic replies. It reads the full text only of messages from your website's contact form, to get the customer's name and contact details.</p>
+              <p>Inquiry Watch has read-only access. It reads the sender, recipients (To and Cc), subject and time of each message, the labels Gmail puts on it (such as Sent or Spam), and a few technical headers that mark newsletters and automatic messages (List-Unsubscribe, Auto-Submitted, X-Autoreply, X-Autorespond and Precedence). The recipients are used to tell a reply to the customer apart from, say, a forward to a colleague. It reads the full text only of messages from your website's contact form, to get the customer's name and contact details.</p>
               <p>I see only what the system reports to me: the sender and subject of possible inquiries, for example one found in Spam, and all alerts during the first days of the pilot.</p>
             </div>
           </details>
@@ -461,7 +461,7 @@
           </details>
           <details>
             <summary>What if I replied by phone?</summary>
-            <div class="answer"><p>Press "Answered" on the alert and it closes. Replies you send from the connected Gmail in the same email thread are recognized automatically. A reply by phone, in person, from another address or in a new email thread isn't, and that's what the button is for.</p></div>
+            <div class="answer"><p>Press "Answered" on the alert and it closes. A reply you send to the customer from the connected Gmail, in the same email thread, is recognized automatically and closes the inquiry, and the morning summary lists what was closed this way. Automatic replies and forwards to someone else don't count. A reply by phone, in person, from another address or in a new email thread isn't recognized, and that's what the button is for.</p></div>
           </details>
           <details>
             <summary>What if an inquiry ends up in Spam?</summary>
