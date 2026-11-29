@@ -211,7 +211,7 @@
             <span class="arch-sub">Shared by every module</span>
             <ul>
               <li>Problem lifecycle (six stages modeled) <span class="badge badge-live">Live</span></li>
-              <li>Audit log of every action <span class="badge badge-live">Live</span></li>
+              <li>Audit log of problems and alerts <span class="badge badge-live">Live</span></li>
               <li>Encrypted access tokens <span class="badge badge-live">Live</span></li>
               <li>Approval step before any action <span class="badge badge-rule">Design rule</span></li>
             </ul>
@@ -254,7 +254,7 @@
                 <li>Skips newsletters, automatic replies, bounced emails and no-reply senders.</li>
                 <li>Recognizes your website's contact form. Messages from the form's address always count as inquiries, and the customer's name, email and phone number are read from the form.</li>
                 <li>Looks in the Spam folder too. Nothing from Spam is added on its own: if a message there looks like a customer, only I (the operator) get a notice with the sender and subject, so it can be moved to your inbox.</li>
-                <li>Sends alerts only between 8:00 and 20:00 in your company's time zone, which is set during setup. An inquiry that passes 24 hours during the night shows up in the morning summary instead.</li>
+                <li>Sends alerts only between 8:00 and 20:00 in the time zone saved for your company (Europe/Belgrade unless changed). An inquiry that passes 24 hours during the night shows up in the morning summary instead.</li>
                 <li>Every morning at 8:00 (same time zone) it sends a summary of inquiries still waiting. If nothing is waiting, there's no message.</li>
                 <li>Each alert has two buttons: "Answered", for when you replied by phone or in person, and "Not an inquiry".</li>
               </ul>
@@ -286,8 +286,6 @@
                 </figure>
               </div>
               <dl class="translation">
-                <dt>Language</dt>
-                <dd>Shown here in English. The bot currently sends alerts in Serbian, with the same layout and the same two buttons.</dd>
                 <dt>Buttons</dt>
                 <dd>"Answered" closes the alert when you replied by phone or in person. "Not an inquiry" closes it when the email wasn't from a customer. Petar is a made-up example.</dd>
               </dl>
@@ -352,7 +350,7 @@
             <span class="badge badge-live">Live</span>
           </li>
           <li>
-            <h3>Everything is logged</h3>
+            <h3>Problems and alerts are logged</h3>
             <p>Every new problem, status change and alert is written to an audit log. A button press that closes a problem is logged with the Telegram name and ID of the person who pressed it, and so is a press from a chat that isn't allowed.</p>
             <span class="badge badge-live">Live</span>
           </li>

@@ -77,7 +77,7 @@
         <li>Each module gets only the access it needs, read-only wherever possible.</li>
         <li>Data is used only to provide the service to your company.</li>
         <li>Data is never sold, never used for advertising and never used to train AI models.</li>
-        <li>Every action the system takes is written to an audit log.</li>
+        <li>Detected problems, status changes and alerts are written to an audit log.</li>
         <li>Access tokens for connected tools are stored encrypted.</li>
         <li>This policy is updated before any new module or AI investigation starts processing new types of data, and companies using the platform are told by email before the change applies to them.</li>
       </ul>
@@ -106,7 +106,7 @@
         <li>For each customer inquiry: the Gmail thread ID, the customer's name and email address and the email subject. For website form messages also the phone number and up to the first 60 characters of the message, which become part of the inquiry title. The full form text is not stored.</li>
         <li>For each message in an inquiry thread: the Gmail message ID, whether it was a customer message or your reply, and the time.</li>
         <li>For threads that are not inquiries: only the thread ID and Gmail's change marker (history ID), so unchanged threads are not read again.</li>
-        <li>Open and closed inquiries waiting for a reply, with their status, and who pressed a Telegram button and when (Telegram name and user ID).</li>
+        <li>Open and closed inquiries waiting for a reply, with their status. When a Telegram button closes an inquiry, or is pressed from a chat that isn't allowed, the log keeps who pressed it and when (Telegram name, user ID and chat ID).</li>
         <li>A log of system actions, such as "alert sent" or "Gmail connection failed". For possible inquiries found in Spam, and for messages that look like a website form but weren't recognized, this log includes the sender and subject.</li>
         <li>Company settings: company name, time zone, website form addresses and the Telegram chat ID that receives alerts.</li>
       </ul>
@@ -115,7 +115,7 @@
       <h2 id="telegram">6. What is sent to Telegram</h2>
       <p>Telegram is the only channel the service uses to send messages.</p>
       <ul>
-        <li>Alert: when an inquiry has waited more than 24 hours without a reply. It contains the customer's name, the email subject (or the start of the form message), when it arrived and how long it has been waiting, plus two buttons: "Answered" and "Not an inquiry". Alerts are sent only between 8:00 and 20:00 in your company's time zone, which is set during setup.</li>
+        <li>Alert: when an inquiry has waited more than 24 hours without a reply. It contains the customer's name, the email subject (or the start of the form message), when it arrived and how long it has been waiting, plus two buttons: "Answered" and "Not an inquiry". Alerts are sent only between 8:00 and 20:00 in the time zone saved for your company (Europe/Belgrade unless changed).</li>
         <li>Morning summary at 8:00 in the same time zone: the same details for every inquiry still waiting. It is not sent if nothing is waiting.</li>
         <li>A notice when the Gmail connection has expired or been revoked.</li>
       </ul>
